@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>sabhya.ai — sabhya-1, a very small language model</title>
+<meta name="description" content="Chat with sabhya-1, a model with exactly one parameter: Sabhya Aggarwal. Ask about PancakeSlicer, keyboards, PCBs and the rest.">
+<link rel="canonical" href="https://sabhya.ai/">
+<meta property="og:title" content="sabhya.ai">
+<meta property="og:description" content="sabhya-1: a language model with one parameter. Ask it anything about Sabhya.">
+<meta property="og:url" content="https://sabhya.ai/">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="aurora" aria-hidden="true"></div>
+
+<nav class="top">
+  <a class="logo" href="/"><span class="mark" aria-hidden="true"></span><span>sabhya<b>.ai</b></span></a>
+  <div class="navlinks">
+    <a href="#chat">Playground</a>
+    <a href="#card">Model card</a>
+    <a href="#evals">Evals</a>
+    <a href="https://github.com/SabhyaAggarwal">GitHub</a>
+  </div>
+</nav>
+
+<header class="intro">
+  <p class="pill"><span class="dot"></span> Now available: <b>sabhya-1</b></p>
+  <h1>A language model with exactly <span class="grad">one parameter</span>.</h1>
+  <p class="lede">The parameter is Sabhya Aggarwal, a student in Delhi who builds PCBs, keyboards and software. Ask about any of it.</p>
+</header>
+
+<main>
+  <section class="chat" id="chat" aria-label="Chat with sabhya-1">
+    <div class="chat-head">
+      <div class="model-pick"><span class="mark sm" aria-hidden="true"></span> sabhya-1 <span class="tag">1P</span></div>
+      <div class="chat-meta"><span id="tok">0 tokens</span><button class="icon" id="clear" title="New chat" aria-label="New chat">↺</button></div>
+    </div>
+    <div class="log" id="log" aria-live="polite"></div>
+    <div class="chips" id="chips"></div>
+    <form class="ask" id="ask" autocomplete="off">
+      <textarea id="q" rows="1" maxlength="400" placeholder="Ask sabhya-1 anything…" aria-label="Message"></textarea>
+      <button type="submit" id="send" aria-label="Send">↑</button>
+    </form>
+    <p class="disclaimer">No model runs here. Sabhya wrote the answers; your browser picks one by keyword. sabhya-1 can make mistakes, but fewer than you'd think, because it can only say things that were written down in advance.</p>
+  </section>
+
+  <aside class="card" id="card">
+    <h2>Model card</h2>
+    <dl class="spec">
+      <div><dt>Model</dt><dd>sabhya-1</dd></div>
+      <div><dt>Parameters</dt><dd>1 (a human)</dd></div>
+      <div><dt>Architecture</dt><dd>Carbon-based, recurrent</dd></div>
+      <div><dt>Training data</dt><dd>GitHub since May 2025, KiCad, the Hack Club Slack, the Arch wiki</dd></div>
+      <div><dt>Context window</dt><dd>About one project at a time</dd></div>
+      <div><dt>Location</dt><dd id="loc"></dd></div>
+      <div><dt>Inference</dt><dd>On your device, in about 0 ms</dd></div>
+      <div><dt>Pricing</dt><dd>Free. No rate limits.</dd></div>
+    </dl>
+    <h3>Intended use</h3>
+    <p>Learning what Sabhya makes. Not suitable for medical, legal or financial advice, or for anything unrelated to circuit boards.</p>
+    <h3>Fluent in</h3>
+    <ul class="stack" id="stack"></ul>
+  </aside>
+</main>
+
+<section class="evals" id="evals">
+  <h2>Evals</h2>
+  <p class="sub">Measured, not estimated. Click a row to ask about it.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Benchmark</th><th>What it measures</th><th class="num">Score</th></tr></thead>
+      <tbody id="evrows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="releases">
+  <h2>Release notes</h2>
+  <ol id="releases"></ol>
+</section>
+
+<footer>
+  <p>sabhya.ai · Other deployments: <a href="https://sabhya.me">sabhya.me</a> · <a href="https://sabhya.cfd">sabhya.cfd</a> · <a href="https://sabhya.vip">sabhya.vip</a> · <a href="https://sabhya.host">sabhya.host</a></p>
+  <p class="muted">Not affiliated with any actual AI lab. The parameter is not open-weights.</p>
+</footer>
+
+<script src="/data.js"></script>
+<script src="/brain.js"></script>
+<script src="/main.js"></script>
+</body>
+</html>
