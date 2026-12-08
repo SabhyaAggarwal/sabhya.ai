@@ -110,6 +110,7 @@
     body.append(think);
     const t0 = performance.now();
     const hit = B.answer(text);
+    window.sa && sa("ask", { id: hit.id });
     await sleep(450 + Math.random() * 500);
     const secs = ((performance.now() - t0) / 1000).toFixed(1);
     think.remove();
