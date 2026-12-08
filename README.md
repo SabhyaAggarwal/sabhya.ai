@@ -35,4 +35,6 @@ docker build -t sabhya.ai .
 docker run --rm -p 8080:8080 sabhya.ai
 ```
 
-Not deployed yet.
+## Deployment
+
+Runs on Orchard (project sabhya.me, deployment `sabhya.ai`), auto-deploying `main`. Until the domain is connected it's served at https://sabhya.me/sabhya.ai/ ; nginx strips that prefix, and the page uses relative asset paths so it works at both places.
